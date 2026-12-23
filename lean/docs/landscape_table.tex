@@ -1,0 +1,103 @@
+% Landscape of contextuality degrees of multi-qubit Pauli configurations (2026-12-20).
+% LaTeX version of notes/landscape_table.md. Standalone; \input the tables into the paper if wanted.
+% Status: K = Lean, kernel-only; K+n = Lean, also trusts n native_decide certificates;
+% CA = computer-assisted, independently checked, not formally verified; C = claimed, not checked by us.
+\documentclass[10pt]{article}
+\usepackage[margin=2cm,landscape]{geometry}
+\usepackage{booktabs,longtable,amsmath,amssymb}
+\newcommand{\st}[1]{\textsf{#1}}
+\begin{document}
+\section*{Landscape of contextuality degrees (as of 20 December 2026)}
+\noindent Status: \st{K} Lean theorem, kernel-only (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound});
+\st{K+$n$} also trusts $n$ \texttt{native\_decide} certificates; \st{CA} computer-assisted, not formally verified;
+\st{C} claimed in a preprint, not checked by us. $\rho=\deg/|L|$. R-numbers refer to \texttt{notes/results\_log.md}.
+Sources: [dB22] de Boutray et al.\ 2022; [M24] Muller et al.\ 2024; [M24h] Muller et al., heuristic upper bounds;
+[LGG1/2] Li, Gupta, Ganesh, arXiv:2610.26465 v1 (20 Oct 2026) / v2 (11 Dec 2026); [J] B.\,W.~Jonah, Aqora preprints
+(20 Oct 2026), Zenodo 10.5281/zenodo.23510634; [Ye] Z.~Ye, Lean library, Zenodo 10.5281/zenodo.25185609, backported in our build;
+[D] A.\,S.~Donahue, \texttt{hoggar-bound-lab} v1.4.0; [B] Bodor, Homa, Naszvadi, Koniorczyk, arXiv:2612.12092.
+
+\subsection*{Exact values}
+\begin{longtable}{llrrlll}
+\toprule
+configuration & qubits & $|L|$ & degree & first obtained & method & verification\\
+\midrule
+$W(3,2)$ (doily) & 2 & 15 & 3 & [dB22] & SAT / odd cycles & \st{K} (ours)\\
+$Q^+(3,2)$ (Peres--Mermin) & 2 & 6 & 1 & classical & parity & \st{K} (ours)\\
+$Q^+(5,2)$ & 3 & 105 & 21 & [M24] & SAT & \st{K+} (ours, sections)\\
+$Q^-(5,2)$ & 3 & 45 & 9 & [M24] & SAT & \st{K} (R4) + witness\\
+$W(5,2)$ & 3 & 315 & 63 & [M24] & SAT & \st{K+} (spectral bound tight)\\
+$Q^+(7,2)$ & 4 & 1575 & 315 & [LGG1] & SAT-certified classification & \st{K+} (ours: spectral; R17 sections)\\
+$Q^-(7,2)$ & 4 & 1071 & 315 & [J] (claimed), [LGG2] & orbit DPLL [Ye] & \st{K} (Ye); \st{K+} in our build (R25)\\
+$W(7,2)$ & 4 & 5355 & 1575 & [J], [LGG2] & via $Q^-(7,2)$, double counting & \st{K} (Ye); \st{K+1} in our build (R24)\\
+$Q^+(9,2)$ & 5 & 23715 & 6975 & [J], [LGG2] & R22 sections + $\deg W(7,2)=1575$ & \st{K+} (R24)\\
+$X_{496}$ & 5 & 10880 & 480 & ours (v1.0) & spectral bound tight & \st{K+} (ours); [D] claims a degree-480 config\\
+\bottomrule
+\end{longtable}
+
+\subsection*{Open values (best bounds)}
+\begin{longtable}{llrlll}
+\toprule
+configuration & qubits & $|L|$ & lower bound (who, method, status) & upper bound (who, method, status) & gap\\
+\midrule
+$Q^-(9,2)$ & 5 & 19635 & 6501 (R4, section--square, \st{K}) & 7087 ([M24h], witness \st{K+}) & 586\\
+$W(9,2)$ & 5 & 86955 & 28791 (R5, transfer, \st{K}) & 31479 ([M24h], witness \st{K+}) & 2688\\
+$Q^+(11,2)$ & 6 & 365211 & 120923 (R17/R22, sections, \st{K}) & 132391 (R18, annealing witness, \st{K+1}) & 11468\\
+$Q^-(11,2)$ & 6 & 332475 & 125624 (R4, \st{K}) & 131700 (R10/R16, product witness, \st{K+}) & 6076\\
+$W(11,2)$ & 6 & 1396395 & 527621 (ours spectral; R5, \st{K}) & 553140 ($\tau_3\otimes\tau_3$, \st{K+}) & 25519\\
+$Q^+(13,2)$ & 7 & 5720715 & 2161545 (R22, \st{K}) & 2336823 (R20, \st{CA}) / 2432556 (R16, \st{K+}) & --\\
+$Q^-(13,2)$ & 7 & -- & 2252409 (R4, \st{K}) & 2351644 (R16, \st{K+}) & --\\
+$W(13,2)$ & 7 & 22362795 & 9227612 (R5, \st{K}) & 9641268 (products, \st{K+}) & --\\
+$W(21,2)$ & 11 & 1466013756075 & 700635949014 (R5, \st{K}) & 711394948848 (R11, \st{K+}) & 1.5\%\\
+\bottomrule
+\end{longtable}
+
+\subsection*{All $N$}
+\begin{longtable}{ll l}
+\toprule
+family & statement & status\\
+\midrule
+$W(2N-1,2)$ & $0.255\cdot2^{-N/2}\le \tfrac12-\rho_N\le 2^{-N/2}$ $(N\ge 7)$ & \st{K} (R29)\\
+$W(2N-1,2)$ & $\liminf(\tfrac12-\rho_N)2^{N/2}\ge(2/\pi)^{3/2}\approx0.508$ & paper proof (ours)\\
+$Q^-(2N-1,2)$ & $0.255\cdot2^{-N/2}\le \tfrac12-\rho\le 2^{-N/2}$ & \st{K} (R7, R29)\\
+$Q^+(2N-1,2)$ & $0.255\cdot2^{-N/2}\le \tfrac12-\rho\le \sqrt2\cdot2^{-N/2}$ & \st{K} (R29)\\
+any $N$-qubit configuration & $\rho\le\rho_N$; averaging over $k$-qubit sections gives at most $\rho_k$ & \st{K} (R28)\\
+$\kappa_N=(\tfrac12-\rho_N)2^{N/2}$ & $\kappa_2=\tfrac35$, $\kappa_3=\tfrac35\sqrt2$, $\kappa_4=\tfrac{14}{17}$, $\kappa_5\in[0.78,0.956]$; not monotone & \st{K} / \st{K+} (R32)\\
+$\kappa_N$ vs.\ magic & bounds on $\kappa_N$ from the maximal stabiliser norm, both directions & \st{K} (R26, R32)\\
+\bottomrule
+\end{longtable}
+
+\subsection*{Maximal magic obtained from degrees (R26)}
+\begin{longtable}{lll}
+\toprule
+quantity & value & status\\
+\midrule
+$\max_{3\text{ qubits}}\sum_{P\ne I}|\langle P\rangle|$ & $21$ & ours v1.0\\
+$\max_{4\text{ qubits}}\sum_{P\ne I}|\langle P\rangle|$ & $21+16\sqrt6\approx60.19$ & upper \st{K+1}; attained \st{K+3} (R33)\\
+$\max_{5\text{ qubits}}\sum_{a\in Q^+(9,2)}|\langle P_a\rangle|$ & $45+56\sqrt2\approx124.20$ & upper \st{K+4}; attained \st{K+7} (R33)\\
+$\max_{4\text{ qubits}}\sum_{a\in Q^+(7,2)}|\langle P_a\rangle|$ & $45$ & ours v1.0\\
+\bottomrule
+\end{longtable}
+
+\subsection*{Complexity}
+\begin{longtable}{lll}
+\toprule
+problem & result & status\\
+\midrule
+Deg, IndDeg & NP-complete & paper (ours v1.0)\\
+induced degree, approximation & $\deg=\mathrm{OPT}$ from E3-Lin(2) on $3\log_2 n+O(1)$ qubits; NP-hard within any constant, quasi-NP-hard within $2^{\log^{1-\varepsilon}n}$ & reduction \st{K+2} (R34); corollaries paper\\
+dense regime $D(X)\to\infty$ & approximable within $1+o(1)$ & \st{K} (ours v1.0)\\
+\bottomrule
+\end{longtable}
+
+\subsection*{Noise (R30)}
+\begin{longtable}{lll}
+\toprule
+setting & threshold & status\\
+\midrule
+$W(5,2)$ game, Werner pairs & $F>0.9542$ & [B]; reproduced\\
+$W(7,2)$ game, Werner pairs & $F>206^{1/4}/4\approx0.9471$ & \st{K+2}\\
+$W(2n-1,2)$, $n\ge7$ & two-sided bracket, $1-\tilde F=\ln(3/2)/n-\Theta(2^{-n/2}/n)$ & \st{K} (R30, win formula R35)\\
+parity test, visibility $\eta$ & $\eta^3>1-2\rho$, so $\eta=\Theta(2^{-n/6})$ & \st{K}\\
+\bottomrule
+\end{longtable}
+\end{document}

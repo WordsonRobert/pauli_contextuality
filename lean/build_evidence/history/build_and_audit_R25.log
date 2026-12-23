@@ -1,0 +1,2133 @@
+note: using toolchain 'lean4-v4.31.0' from override set on '/tmp/work/lean'
+note: to remove: elan override unset --path '/tmp/work/lean' | to suppress: ELAN_NO_OVERRIDE_NOTICE=1
+⚠ [1170/1507] Replayed PauliContextuality.Cover
+warning: PauliContextuality/Cover.lean:78:5: Variable name `hsub` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/Cover.lean:89:45: Variable name `hc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/Cover.lean:111:45: Variable name `hc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1230/1507] Replayed PauliContextuality.Bounds
+warning: PauliContextuality/Bounds.lean:25:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.flip_flip`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Bounds.lean:31:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.sum_flip`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Bounds.lean:147:5: Variable name `hsub` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1231/1507] Replayed PauliContextuality.CycleSign
+warning: PauliContextuality/CycleSign.lean:109:0: automatically included section variable(s) unused in theorem `PauliCtx.ysum_perm`:
+  [LinearOrder (V n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (V n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/CycleSign.lean:128:0: automatically included section variable(s) unused in theorem `PauliCtx.even_count_erase`:
+  [LinearOrder (V n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (V n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1683/1991] Replayed PauliContextuality.Invariance
+warning: PauliContextuality/Invariance.lean:32:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.dual_apply_eq_sum`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:40:12: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Invariance.lean:115:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.map_symm_map`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:182:0: automatically included section variable(s) unused in theorem `PauliCtx.sum_triple`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:232:0: automatically included section variable(s) unused in theorem `PauliCtx.keyV_inj`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:245:0: Definition `PauliCtx.ordV` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: PauliContextuality/Invariance.lean:280:0: automatically included section variable(s) unused in theorem `PauliCtx.invα_congr`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:291:0: automatically included section variable(s) unused in theorem `PauliCtx.tripleWord_map`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:297:0: automatically included section variable(s) unused in theorem `PauliCtx.count_wordα`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Invariance.lean:414:28: This simp argument is unused:
+  Equiv.symm_apply_eq
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵e̵q̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1751/1991] Replayed PauliContextuality.PauliMatrix
+warning: PauliContextuality/PauliMatrix.lean:118:31: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [e, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/PauliMatrix.lean:131:8: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵ ̵ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/PauliMatrix.lean:302:81: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2389/2447] Replayed PauliContextuality.Spectral
+warning: PauliContextuality/Spectral.lean:192:4: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im,
+      z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵sub_zero, Complex.natCast_re, Complex.natCast_im, mul_zero] at hre
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Spectral.lean:196:33: This simp argument is unused:
+  Complex.im_ofNat
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.re_ofNat,̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵i̵m̵_̵o̵f̵N̵a̵t̵] at hre
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2390/2447] Replayed PauliContextuality.SpectralConfig
+warning: PauliContextuality/SpectralConfig.lean:274:13: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [d, F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵ ̵ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2392/2447] Replayed PauliContextuality.Hardness
+warning: PauliContextuality/Hardness.lean:137:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.GSys.opt_le`:
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Hardness.lean:140:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.GSys.exists_opt`:
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Hardness.lean:163:42: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.isValue, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Matrix.cons_val_one, Matrix.cons_val_two,
+  ̲  ̲ ̲ ̲ ̲ ̲Matrix.head_cons, Matrix.tail_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Hardness.lean:163:64: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.isValue, Matrix.cons_val_zero, M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵o̵n̵e̵,̵Matrix.cons_val_two,
+        Matrix.head_cons, Matrix.tail_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Hardness.lean:164:6: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.isValue, Matrix.cons_val_zero, Matrix.cons_val_one,
+        Matrix.c̵o̵n̵s̵_̵v̵a̵l̵_̵t̵w̵o̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵head_cons, Matrix.tail_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Hardness.lean:164:27: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.isValue, Matrix.cons_val_zero, Matrix.cons_val_one,
+        Matrix.cons_val_two, Matrix.h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵M̵a̵tr̵i̵x̵.̵t̵ail_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Hardness.lean:164:45: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.isValue, Matrix.cons_val_zero, Matrix.cons_val_one,
+        Matrix.cons_val_two, Matrix.head_cons,̵ ̵M̵a̵t̵r̵i̵x̵.̵t̵a̵i̵l̵_̵c̵o̵n̵s̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Hardness.lean:173:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.sum_three`:
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Hardness.lean:224:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.split_middle`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2455/2904] Replayed PauliContextuality.SpectralW
+warning: PauliContextuality/SpectralW.lean:32:27: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [Fintype.card_prod, F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵ ̵ZMod.card, ← mul_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2456/2904] Replayed PauliContextuality.Cone
+warning: PauliContextuality/Cone.lean:58:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.mem_lift`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Cone.lean:71:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.card_lift`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Cone.lean:74:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.sum_lift`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Cone.lean:317:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2459/2904] Replayed PauliContextuality.Transfer
+warning: PauliContextuality/Transfer.lean:43:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.card_imgL`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Transfer.lean:46:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.map_mul_symm`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Transfer.lean:302:43: Variable name `φ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2461/2904] Replayed PauliContextuality.Profile
+warning: PauliContextuality/Profile.lean:29:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.map_mul`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2465/2904] Replayed PauliContextuality.Gadget
+info: PauliContextuality/Gadget.lean:159:21: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: PauliContextuality/Gadget.lean:307:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.cp_inj`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Gadget.lean:313:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.pv_inj`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Gadget.lean:316:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.disj_line`:
+  [Fintype ν]
+  [Fintype ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Gadget.lean:336:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.mem_lineOf_inr`:
+  [Fintype ν]
+  [Fintype ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Gadget.lean:440:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.viol_eq_sum`:
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Gadget.lean:472:34: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  simp [zOf, s, sc,̵ ̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2466/2904] Replayed PauliContextuality.ToE3
+warning: PauliContextuality/ToE3.lean:31:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.pos_inj`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:37:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.sum_pos`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:49:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.len_le`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:69:64: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [var3, Matrix.cons_val_zero, Matrix.cons_val_one,̵ ̵M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/ToE3.lean:71:98: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PauliContextuality/ToE3.lean:71:88: 'all_goals omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PauliContextuality/ToE3.lean:142:8: This simp argument is unused:
+  show ¬(j.val + 1 + 2 < len S e) by omega
+
+Hint: Omit it from the simp argument list.
+  simp [h0, h3, show 0 < len S e by omega, show j.val + 1 < len S e by omega,
+        show 0 < j.val by omega, show j.val + 2 < len S e by o̵m̵e̵g̵a̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵h̵o̵w̵ ̵¬̵ ̵(̵j̵.̵v̵a̵l̵ ̵+̵ ̵1̵ ̵+̵ ̵2̵ ̵<̵ ̵l̵e̵n̵ ̵S̵ ̵e̵)̵ ̵b̵y̵ ̵omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/ToE3.lean:144:20: This simp argument is unused:
+  show 0 < len S e by omega
+
+Hint: Omit it from the simp argument list.
+  simp [h0, h3, show 0̵ ̵<̵ ̵l̵e̵n̵ ̵S̵ ̵e̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵ ̵s̵h̵o̵w̵ ̵j.val + 1 < len S e by omega, show 0 < j.val by omega,
+  ̲  ̲ ̲ ̲ ̲ ̲show j.val + 2 < len S e by omega, show j.val + 1 + 2 < len S e by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/ToE3.lean:138:16: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PauliContextuality/ToE3.lean:138:6: 'all_goals ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PauliContextuality/ToE3.lean:153:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.chA_eq`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:235:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.viol_rows`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:242:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.len_ge`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/ToE3.lean:274:24: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  simp [c,̵ ̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵h̵r̵e̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2490/2904] Replayed PauliContextuality.Tractable
+warning: PauliContextuality/Tractable.lean:82:0: automatically included section variable(s) unused in theorem `PauliCtx.Config.eff_single`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2493/2904] Replayed PauliContextuality.Realize
+warning: PauliContextuality/Realize.lean:49:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.emb_inj`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:68:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.Psi_off`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:163:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.locPt_inj`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:203:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.lineOf_loc`:
+  [Fintype ν]
+  [Fintype ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:226:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.regZ_add`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:248:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.regZ_cLab`:
+  [Fintype ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:257:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.bcQ_add`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:284:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.suppQ_cLab`:
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:374:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.regZ_zero`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:376:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.regZ_of_sum`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:383:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.suppQ_zero`:
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:384:22: This simp argument is unused:
+  bcQ
+
+Hint: Omit it from the simp argument list.
+  simp [suppQ,̵ ̵b̵c̵Q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/Realize.lean:395:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.bc_lab_copy`:
+  [Fintype ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:399:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.cover`:
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:410:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.inter_le_one`:
+  [Fintype ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:441:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.triangle`:
+  [Fintype ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:547:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.locPt_mem_lline`:
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:547:25: Variable name `E` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/Realize.lean:578:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.isLoc_copy`:
+  [Fintype ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:583:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.isLoc_priv`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:597:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.closes_perm12`:
+  [Fintype ν]
+  [Fintype ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:599:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.closes_perm23`:
+  [Fintype ν]
+  [Fintype ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:602:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.sum_perm12`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:603:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.sum_perm23`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:606:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.sum_rot`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/Realize.lean:609:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.eq_add_of_sum`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2494/2904] Replayed PauliContextuality.RealizeDeg
+warning: PauliContextuality/RealizeDeg.lean:36:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.toV_add`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:38:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.toV_inj`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:45:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.LQ_add_self`:
+  [Fintype ν]
+  [DecidableEq ν]
+  [Fintype ε]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [DecidableEq ν] [Fintype ε] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:48:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.toV_zero`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:50:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.omega_toV`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:54:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.dot_toV`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:58:0: automatically included section variable(s) unused in theorem `PauliCtx.Hardness.ycount_toV`:
+  [DecidableEq ν]
+  [DecidableEq ε]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ν] [DecidableEq ε] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/RealizeDeg.lean:92:6: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/RealizeDeg.lean:92:8: Variable name `b` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2921/3352] Replayed PauliContextuality.PhaseStates
+warning: PauliContextuality/PhaseStates.lean:32:12: `Nat.succ_mul_choose_eq` has been deprecated: Use `Nat.add_one_mul_choose_eq` instead
+warning: PauliContextuality/PhaseStates.lean:131:0: automatically included section variable(s) unused in theorem `PauliCtx.Spectral.normSq_sum_eq`:
+  [DecidableEq d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/PhaseStates.lean:181:31: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  simp only [w, star_mulVec,̵ ̵s̵t̵a̵r̵_̵s̵t̵a̵r̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/PhaseStates.lean:248:24: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [sum_const, s̵mul_e̵q̵_̵m̵u̵l̵,̵ ̵m̵u̵l̵_̵neg, mul_one, boolFinset, Equiv.coe_fn_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/PhaseStates.lean:248:37: This simp argument is unused:
+  mul_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [sum_const, smul_eq_mul, mul_n̵e̵g̵,̵ ̵m̵u̵l̵_̵one, boolFinset, Equiv.coe_fn_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/PhaseStates.lean:248:46: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [sum_const, smul_eq_mul, mul_neg, m̵u̵l̵_̵o̵n̵e̵,̵ ̵boolFinset, Equiv.coe_fn_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2924/3352] Replayed PauliContextuality.QuantumGame
+warning: PauliContextuality/QuantumGame.lean:73:13: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [if_p̵o̵s̵ ̵r̵f̵l̵,̵ ̵i̵f̵_̵neg one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/QuantumGame.lean:90:89: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [smul_mul_smul_comm, add_mul, mul_add, one_mul, mul_one, neg_mul, mul_neg, n̵e̵g̵_̵n̵e̵g̵,̵ ̵hP]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/QuantumGame.lean:96:13: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [s̵m̵u̵l̵_̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵add_mul, mul_add, one_mul, mul_one, smul_mul_assoc, mul_smul_comm, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/QuantumGame.lean:171:13: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵m̵u̵l̵_̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵a̵d̵d̵_̵m̵u̵l̵,̵[̲a̲d̲d̲_̲m̲u̲l̲,̲ mul_add, one_mul, mul_one, smul_mul_assoc, mul_smul_comm, smul_smul,
+  ̲  ̲ ̲ ̲trace_smul, trace_add, trace_one, card_bas, smul_eq_mul, ← mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2980/3352] Replayed PauliContextuality.TightConverse
+warning: PauliContextuality/TightConverse.lean:84:4: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im,
+      z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵sub_zero, Complex.natCast_re, Complex.natCast_im, mul_zero, Complex.re_ofNat,
+  ̵  ̵ ̵ ̵Complex.im_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/TightConverse.lean:198:69: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [dR, F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵ ̵ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2985/3352] Replayed PauliContextuality.Section
+warning: PauliContextuality/Section.lean:109:66: Variable name `p` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [2992/3352] Replayed PauliContextuality.Audit
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.mulPG_assoc  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.mulPG_inv  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.mulPG_central  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.comm_rule  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.canon_sq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.signK_even  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.sign_symm  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.deg_gauge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.mem_range_of_cycles  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.deg_eq_of_cycles  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.prod_canon_even  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.cycle_parity_eq_inversions  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.deg_invariant  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.deg_invariant_equiv  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.nc_bound  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.nc_bound_attained  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.nc_bound_mixture  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.attenuation_iff  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.odd_cycle_forces_violation  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.uniform_cover  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.uniform_cover_deg  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.uniform_cover_rigid  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.uniform_cover_excess  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.card_nontight_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.packing_le_deg  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.packing_le_ratio  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.deg_le_half  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.pauli_mul  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.trace_pauli  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.trace_pauli_mul  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.pauli_hermitian  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.pauli_comm  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.pauli_completeness  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.trace_cube_comm  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.trace_cube_viol  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rayleigh  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.cubic_trace_bound  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.spectral_lower  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.lines_W  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_lower  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_le_half  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_tendsto_half  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.infinitely_many_strict_jumps  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.cone_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.cone_degree_pauli  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.chain_lemma  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.split_opt  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.split_share  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.split_middle  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.one_equation_b0  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.one_equation_ind  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.one_equation_sub  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.neg_lines  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_le_explicit  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_lt_half  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_strict_jumps  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_not_eventually_const  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.transfer  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.transfer_cover  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.transfer_rigid  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.Sp_trans_pairs  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.Sp_trans_lines  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_max  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_mono  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_rigid  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.profile_bound  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.packing_orbit  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.P_join  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.mh_join  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tau_mul  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.local_lower  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.local_upper  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.deg_phi  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.induced_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.sub_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.toE3_opt  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.reduction_sub  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Hardness.reduction_ind  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.no_deletion  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.unavoidable  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.deg_two_points  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rademacher_abs  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.cube_trace_lower  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.sum_abs_ev  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.exists_good_phase  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.asy5_bound  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.wallis_w  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.delta_lower  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rate_explicit  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rho_window  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.liminf_delta  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1_weak  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1_gap  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_configX_map  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.card_lines_configX_map  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1_embed  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1_embed_weak  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.condExp_avg  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.greedy_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.greedy_half  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den2  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.bestWins_eq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.classicalValue_eq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.classicalValue_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.mixture_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.value_attained  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Config.agree_le_of_violated  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_value_eq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_value_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_value_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_value_tendsto  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.operator_solution  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.epr_expect  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.alice_valid  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.quantum_win  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.quantum_perfect  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.pauli_expand  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.flat_Mg  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.flat_trace_cube  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tight_of_flat  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.B_mono  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.spectral_lower_of_valid  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.valid_ge_rayleigh  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.ceiling  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.mem_kerW_iff_lines  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.qplus_mem_kerW  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.qplus_not_linear  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.violated_eq_iff  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.fiberEquiv  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.isotropic_finrank_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.six_mul_lines_le  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den3_qubits  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.lines_Xstd  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_Xstd_cone  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.std_section_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.exists_sympData  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.finrank_of_sympData  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.finrank_radical_of_sympData  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.section_deg_of_sympData  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_section_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_section_degree'  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.omega_span  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.den1_intrinsic  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.intrinsic_min  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.psd_mul_zero_of_trace  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.cubic_eq_case  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.rank_one_of_idem  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tight_converse  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tight_iff  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.finrank_hyp  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.finrank_radical_hyp  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tangent_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_W_pred  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.lines_image_fun  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_configX_fun  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.qplus_isQuad  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.qminus_isQuad  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.secQ_eq_image  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.secQ_deg  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.Q_section_degree_b  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.mem_radical_hyp_self  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.nontangent_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.omegaB_surjective  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.quad_eq_qplus_add  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tvL_omega  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.quad_tvL  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.secQ_shift  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_secQ_shift  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_secQ_type  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.qminus_eq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_secQ_qminus  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.card_secQ_type  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.card_secQ_qminus  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.std_sub_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.lines_XY  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_XY_cone  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.deg_cone_GY  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.secQ_eq_image_XY  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.secQ_deg_of_sympData  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.Q_section_degree_a  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.Q_section_degree_a'  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.radical_hyp_eq  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tangent_quad_degree  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.tangent_quad_card  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.card_XY  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W_ge_of  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W11_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W13_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W15_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W17_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W19_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:71:0: OK   PauliCtx.Spectral.W21_ge  (native certificates: 0)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.den3_density  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W5_tangent  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W7_tangent  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qplus7_nontangent  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qminus7_nontangent  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.deg_quad5  (native certificates: 15)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.deg_quad5'  (native certificates: 15)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.deg_quad7_plus  (native certificates: 3)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tangent_quad7  (native certificates: 15)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.card_QP5  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.card_QM5  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.card_QM4  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tan_count_plus7  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tan_count_minus7  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tan_count_plus9  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tangent_Qplus7  (native certificates: 18)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tangent_Qminus7  (native certificates: 18)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tangent_Qplus9  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Qm7.qm7_ge_216  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Qm7.qm7_le_315  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Qm7.qm7_bounds  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Qm7.Qminus7_bounds  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W5_eq_63  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qplus7_eq_315  (native certificates: 3)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.three_qubit_bound  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.three_qubit_bound_le  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.three_qubit_barrier  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.doily_rigid  (native certificates: 6)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W3_eq_3  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W7_ge_1080  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W7_ge_1451  (native certificates: 0)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W7_le_1575  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W9_ge_28786  (native certificates: 0)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W9_le_31479  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qp9_ge_6426  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qp9_ge_4783  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qp9_le_6975  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qm9_ge_4873  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qm9_le_7087  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.rho_chain  (native certificates: 8)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tau3  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.tau4  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W11_le  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W13_le  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W15_le  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W17_le  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qp5_eq_21  (native certificates: 10)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qm5_eq_9  (native certificates: 10)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qp5_rigid  (native certificates: 11)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qm5_rigid  (native certificates: 11)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.Model.local_closure  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.Model.mlab_spec  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.lab_inj  (native certificates: 3)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.lab_ne_zero  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.line_sum  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.line_comm  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.line_sgn  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.closure  (native certificates: 9)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.realized_degree  (native certificates: 12)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.realized_sub_degree  (native certificates: 12)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Hardness.induced_reduction  (native certificates: 12)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Sint_QP  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qplus7_flat  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.Qplus7_eq_315_flat  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.X496_lines  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.X496_le_480  (native certificates: 2)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.X496_ge_480  (native certificates: 3)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.X496_eq_480  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.steps7_ok  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.kerW3_eq_zero  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.finrank_kerW3  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.card_kerW3  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.rank_incW3  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.card_fiber_violated  (native certificates: 1)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.W19_le  (native certificates: 4)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.rho_chain_ext  (native certificates: 5)
+info: PauliContextuality/Audit.lean:117:0: OK   PauliCtx.Spectral.rho_strict_chain  (native certificates: 10)
+⚠ [2993/3352] Replayed PauliContextuality.AntisymSpectral
+warning: PauliContextuality/AntisymSpectral.lean:25:0: automatically included section variable(s) unused in theorem `PauliCtx.AntisymSpectral.nsq_nonneg`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/AntisymSpectral.lean:27:0: automatically included section variable(s) unused in theorem `PauliCtx.AntisymSpectral.fsq_nonneg`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/AntisymSpectral.lean:31:0: automatically included section variable(s) unused in theorem `PauliCtx.AntisymSpectral.lagrange_le`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PauliContextuality/AntisymSpectral.lean:216:0: automatically included section variable(s) unused in theorem `PauliCtx.AntisymSpectral.fsq_eq_trace`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2994/3352] Replayed PauliContextuality.SectionSquare
+warning: PauliContextuality/SectionSquare.lean:305:4: This simp argument is unused:
+  show (0 : F) + 0 = 0 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp (config := {̵d̵e̵c̵i̵d̵e̵{̲ ̲d̲e̲c̲i̲d̲e̲ := t̵r̵u̵e̵}̵)̵t̲r̲u̲e̲ ̲}̲)̲ only [iPow_zero, iPow_two, iPow_one', iPow_three, if_true,
+  ̲  ̲ ̲ ̲if_false, show (̵0̵ ̵:̵ ̵F̵)̵ ̵+̵ ̵0̵ ̵=̵ ̵0̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵ ̵s̵h̵o̵w̵ ̵(1 : F) + 1 = 0 from rfl, show (0 : F) + 1 = 1 from rfl,
+  ̲  ̲ ̲ ̲show (1 : F) + 0 = 1 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionSquare.lean:305:35: This simp argument is unused:
+  show (1 : F) + 1 = 0 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp (config := {̵d̵e̵c̵i̵d̵e̵{̲ ̲d̲e̲c̲i̲d̲e̲ := t̵r̵u̵e̵}̵)̵t̲r̲u̲e̲ ̲}̲)̲ only [iPow_zero, iPow_two, iPow_one', iPow_three, if_true,
+  ̲  ̲ ̲ ̲if_false, show (0 : F) + 0 = 0 from rfl, show (̵1̵ ̵:̵ ̵F̵)̵ ̵+̵ ̵1̵ ̵=̵ ̵0̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵h̵o̵w̵ ̵(0 : F) + 1 = 1 from rfl,
+  ̲  ̲ ̲ ̲show (1 : F) + 0 = 1 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionSquare.lean:306:4: This simp argument is unused:
+  show (0 : F) + 1 = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp (config := { ̲decide := true ̲}) only [iPow_zero, iPow_two, iPow_one', iPow_three, if_true,
+  ̲  ̲ ̲ ̲if_false,
+  ̵  ̵ ̵ ̵show (0 : F) + 0 = 0 from rfl, show (1 : F) + 1 = 0 from rfl,
+      show (0̵ ̵:̵ ̵F̵)̵ ̵+̵ ̵1 =̵ ̵1̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵ ̵s̵h̵o̵w̵ ̵(̵1̵ ̵: F) + 0 = 1 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionSquare.lean:306:35: This simp argument is unused:
+  show (1 : F) + 0 = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp (config := { ̲decide := true ̲}) only [iPow_zero, iPow_two, iPow_one', iPow_three, if_true,
+  ̲  ̲ ̲ ̲if_false,
+  ̵  ̵ ̵ ̵show (0 : F) + 0 = 0 from rfl, show (1 : F) + 1 = 0 from rfl,
+      show (0 : F) + 1 = 1 from rfl,̵ ̵s̵h̵o̵w̵ ̵(̵1̵ ̵:̵ ̵F̵)̵ ̵+̵ ̵0̵ ̵=̵ ̵1̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionSquare.lean:378:70: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/SectionSquare.lean:430:60: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵ ̵ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2995/3352] Replayed PauliContextuality.SectionCount
+warning: PauliContextuality/SectionCount.lean:40:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [qplus_mk, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵mul_zero, zero_add, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionCount.lean:47:4: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8625/8671] Replayed FourQubitMagic.FourQubitContextualityCore
+warning: FourQubitMagic/FourQubitContextualityCore.lean:351:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:351:4: 'all_goals exact absurd hs (by decide)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:474:10: This simp argument is unused:
+  zmod2_two_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵z̵m̵o̵d̵2̵_̵t̵w̵o̵_̵m̵u̵l̵,̵ ̵z̵m̵o̵d̵2̵_̵m̵u̵l̵_̵t̵w̵o̵]̵[̲z̲m̲o̲d̲2̲_̲m̲u̲l̲_̲t̲w̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:480:10: This simp argument is unused:
+  zmod2_two_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵z̵m̵o̵d̵2̵_̵t̵w̵o̵_̵m̵u̵l̵,̵ ̵z̵m̵o̵d̵2̵_̵m̵u̵l̵_̵t̵w̵o̵]̵[̲z̲m̲o̲d̲2̲_̲m̲u̲l̲_̲t̲w̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:693:47: This simp argument is unused:
+  hac_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab_ne.symm, ha̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵bc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:693:60: This simp argument is unused:
+  hbc_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab_ne.symm, hac_ne.symm,̵ ̵h̵b̵c̵_̵n̵e̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:696:47: This simp argument is unused:
+  hac_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab_ne.symm, ha̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵bc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:696:60: This simp argument is unused:
+  hbc_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab_ne.symm, hac_ne.symm,̵ ̵h̵b̵c̵_̵n̵e̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:699:26: This simp argument is unused:
+  hbc_ne
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hb̵c̵_̵n̵e̵,̵ ̵h̵ab_ne.symm, hac_ne.symm, hbc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:699:34: This simp argument is unused:
+  hab_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵a̵c_ne.symm, hbc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:702:26: This simp argument is unused:
+  hbc_ne
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hb̵c̵_̵n̵e̵,̵ ̵h̵ab_ne.symm, hac_ne.symm, hbc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:702:34: This simp argument is unused:
+  hab_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵a̵c_ne.symm, hbc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:702:47: This simp argument is unused:
+  hac_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hab_ne, hac_ne, hbc_ne, hab_ne.symm, ha̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵bc_ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:905:31: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [ellCenters,̵ ̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:936:28: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [outPts,̵ ̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:967:31: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [ellCenters,̵ ̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1058:19: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵n̵e̵,̵ ̵↓reduceIte, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1058:24: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [hne, ↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵,̵ ̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1245:46: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [dec4,̵ ̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1249:46: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [dec3,̵ ̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1289:15: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵[̲F̲i̲n̲.̲v̲a̲l̲_̲o̲n̲e̲,̲ Fin.val_two, show (3 : Fin 4).val = 3 by rfl, Nat.shiftRight_eq_div_pow,
+  ̲  ̲ ̲ ̲ ̲ ̲Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1289:29: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.val_zero, Fin.val_o̵n̵e̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵two, show (3 : Fin 4).val = 3 by rfl,
+        Nat.shiftRight_eq_div_pow, Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1289:42: This simp argument is unused:
+  Fin.val_two
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.val_zero, Fin.val_one, F̵i̵n̵.̵v̵a̵l̵_̵t̵w̵o̵,̵ ̵show (3 : Fin 4).val = 3 by rfl,
+        Nat.shiftRight_eq_div_pow, Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1289:55: This simp argument is unused:
+  show (3 : Fin 4).val = 3 by rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.val_zero, Fin.val_one, Fin.val_two, s̵h̵o̵w̵ ̵(̵3̵ ̵:̵ ̵F̵i̵n̵ ̵4̵)̵.̵v̵a̵l̵ ̵=̵ ̵3̵ ̵b̵y̵ ̵r̵f̵l̵,̵Nat.shiftRight_eq_div_pow,
+        Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1297:15: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵[̲F̲i̲n̲.̲v̲a̲l̲_̲o̲n̲e̲,̲ Fin.val_two, Nat.shiftRight_eq_div_pow, Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1297:29: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.val_zero, F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵ ̵Fin.val_two, Nat.shiftRight_eq_div_pow, Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1297:42: This simp argument is unused:
+  Fin.val_two
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.val_zero, Fin.val_one, F̵i̵n̵.̵v̵a̵l̵_̵t̵w̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵Nat.shiftRight_eq_div_pow, Nat.and_one_is_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1593:25: 'change dec3 (enc3 p3) = 0' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1838:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1838:39: 'simp [zmod2_two_mul, zmod2_mul_two]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:1967:70: This simp argument is unused:
+  List.contains_eq_mem
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.and_eq_true, bne_iff_ne, ne_eq, beq_iff_eq, L̵i̵s̵t̵.̵c̵o̵n̵t̵a̵i̵n̵s̵_̵e̵q̵_̵m̵e̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵decide_eq_true_eq] at ha_ok
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitContextualityCore.lean:2164:26: 'change dec3 (enc3 p) = 0' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8628/8671] Replayed FourQubitMagic.FourQubitCDCertEngine
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:1143:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2282:76: This simp argument is unused:
+  hbc_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, hab_ne.symm, hb̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵ac_ne.symm, heab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2282:89: This simp argument is unused:
+  hac_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, hab_ne.symm, hbc_ne.symm, ha̵c̵_̵n̵e.̵s̵y̵m̵m̵,̵ ̵h̵e̵ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2284:49: This simp argument is unused:
+  hbc_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, h̵b̵c̵_̵n̵e̵,̵ ̵hac_ne, hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲heac]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2284:65: This simp argument is unused:
+  hab_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, ha̵b_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵b̵c_ne.symm, hac_ne.symm, heac]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2293:78: This simp argument is unused:
+  hbc_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, hab_ne.symm, hb̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵ac_ne.symm, hba]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2293:91: This simp argument is unused:
+  hac_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, hab_ne.symm, hbc_ne.symm, ha̵c̵_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵ba]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2295:43: This simp argument is unused:
+  hab_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, h̵a̵b̵_̵n̵e̵,̵ ̵hbc_ne, hac_ne, hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hebc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2295:59: This simp argument is unused:
+  hac_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, h̵a̵c̵_̵n̵e̵,̵ ̵hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hebc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2304:51: This simp argument is unused:
+  hbc_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, h̵b̵c̵_̵n̵e̵,̵ ̵hac_ne, hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hca]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2304:67: This simp argument is unused:
+  hab_ne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, hac_ne, ha̵b_̵n̵e̵.̵s̵y̵m̵m̵,̵ ̵h̵b̵c_ne.symm, hac_ne.symm, hca]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2306:45: This simp argument is unused:
+  hab_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, h̵a̵b̵_̵n̵e̵,̵ ̵hbc_ne, hac_ne, hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDCertEngine.lean:2306:61: This simp argument is unused:
+  hac_ne
+
+Hint: Omit it from the simp argument list.
+  simp [fa, fb, fc, hab_ne, hbc_ne, h̵a̵c̵_̵n̵e̵,̵ ̵hab_ne.symm, hbc_ne.symm, hac_ne.symm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8636/8671] Replayed FourQubitMagic.FourQubitQminus52
+warning: FourQubitMagic/FourQubitQminus52.lean:1265:36: This simp argument is unused:
+  hPk
+
+Hint: Omit it from the simp argument list.
+  simp [hP̵k̵,̵ ̵h̵bit_or, hprev0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8638/8671] Replayed FourQubitMagic.FourQubitW52DPLLSoundness
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:95:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:95:22: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:462:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:665:34: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [bne_iff_ne, ne_eq, b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵ ̵hc0, hc9, hq, not_false_eq_true, and_self, decide_true,
+  ̲  ̲ ̲ ̲ ̲ ̲↓reduceIte] at hc'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:666:6: This simp argument is unused:
+  decide_true
+
+Hint: Omit it from the simp argument list.
+  simp only [bne_iff_ne, ne_eq, beq_iff_eq, hc0, hc9, hq, not_false_eq_true, and_self,
+        d̵e̵c̵i̵d̵e̵_̵t̵r̵u̵e̵,̵ ̵↓reduceIte] at hc'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1302:150: This simp argument is unused:
+  Ne.symm hne_ac
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm hne_a̵c̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵n̵e̵_̵bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1302:166: This simp argument is unused:
+  Ne.symm hne_bc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm hne_ac,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵n̵e̵_̵b̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1303:150: This simp argument is unused:
+  Ne.symm hne_ac
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm h̵n̵e̵_̵a̵c̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1303:166: This simp argument is unused:
+  Ne.symm hne_bc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm h̵n̵e̵_̵a̵c̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵n̵e̵_̵b̵c̵]̵h̲n̲e̲_̲a̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1304:126: This simp argument is unused:
+  hne_bc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, h̵n̵e̵_̵b̵c̵,̵ ̵Ne.symm hne_ab, Ne.symm hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1304:134: This simp argument is unused:
+  Ne.symm hne_ab
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm h̵n̵e̵_̵a̵b̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1305:126: This simp argument is unused:
+  hne_bc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, h̵n̵e̵_̵b̵c̵,̵ ̵Ne.symm hne_ab, Ne.symm hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1305:134: This simp argument is unused:
+  Ne.symm hne_ab
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm h̵n̵e̵_̵a̵b̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1305:150: This simp argument is unused:
+  Ne.symm hne_ac
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm h̵n̵e̵_̵a̵c̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1306:54: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵i̵n̵s̵e̵r̵t̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵s̵i̵n̵g̵l̵e̵t̵o̵n̵,̵[̲F̲i̲n̲s̲e̲t̲.̲m̲e̲m̲_̲s̲i̲n̲g̲l̲e̲t̲o̲n̲,̲ Prod.mk.injEq, hne_ab,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1306:110: This simp argument is unused:
+  hne_ab
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab̵,̵ ̵h̵n̵e̵_̵a̵c, hne_bc, Ne.symm hne_ab, Ne.symm hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1306:118: This simp argument is unused:
+  hne_ac
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_a̵c̵,̵ ̵h̵n̵e̵_̵bc, Ne.symm hne_ab, Ne.symm hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1306:134: This simp argument is unused:
+  Ne.symm hne_ab
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm h̵n̵e̵_̵a̵b̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_ac, Ne.symm hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1306:150: This simp argument is unused:
+  Ne.symm hne_ac
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Prod.mk.injEq, hne_ab, hne_ac, hne_bc, Ne.symm hne_ab, Ne.symm h̵n̵e̵_̵a̵c̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵hne_bc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1085:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1596:25: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1596:13: 'rw [← hvw]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1596:25: 'exact h2' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1672:13: This simp argument is unused:
+  cP_of
+
+Hint: Omit it from the simp argument list.
+  simp only [c̵P̵_̵o̵f̵,̵ ̵Finset.mem_filter, Finset.mem_univ, true_and] at hu ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1686:13: This simp argument is unused:
+  cN_of
+
+Hint: Omit it from the simp argument list.
+  simp only [c̵N̵_̵o̵f̵,̵ ̵Finset.mem_filter, Finset.mem_univ, true_and] at hu ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1751:45: This simp argument is unused:
+  ham
+
+Hint: Omit it from the simp argument list.
+  simp [jF,̵ ̵h̵a̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1751:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1809:14: This simp argument is unused:
+  testBit_bitOr_single
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵t̵e̵s̵t̵B̵i̵t̵_̵b̵i̵t̵O̵r̵_̵s̵i̵n̵g̵l̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:84: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:84: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:56: 'constructor' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:72: 'intro h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1904:84: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:56: 'constructor' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:72: 'intro h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:1933:84: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2353:29: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h1v, h2v, h2̵u,̵ ̵h̵u̵q, hvq', true_and, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2359:57: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵2̵u̵,̵ ̵Bool.false_eq_true, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2359:62: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [h2u, B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵false_and, and_false, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2379:16: This simp argument is unused:
+  h1u
+
+Hint: Omit it from the simp argument list.
+  simp [h1̵u̵,̵ ̵h̵2u, h1v, h2v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2379:21: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp [h1u, h2̵u̵,̵ ̵h̵1v, h2v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2380:86: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵2̵u̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2381:22: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2381:81: This simp argument is unused:
+  h1u
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵1̵u̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2382:22: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2382:81: This simp argument is unused:
+  h1u
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵1̵u̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2406:31: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h1v, h2v, h2̵u,̵ ̵h̵u̵q, hvq', true_and, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2411:92: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵2̵u̵,̵ ̵B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵[̲B̲o̲o̲l̲.̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲false_and, and_false, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2412:24: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2415:24: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2250:81: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2250:81: 'tauto' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2633:29: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h1v, h2v, h2̵u,̵ ̵h̵u̵q, hvq', true_and, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2639:57: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵2̵u̵,̵ ̵Bool.false_eq_true, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2639:62: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [h2u, B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵false_and, and_false, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2667:31: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [h1v, h2v, h2̵u,̵ ̵h̵u̵q, hvq', true_and, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2672:92: This simp argument is unused:
+  h2u
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵2̵u̵,̵ ̵B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵[̲B̲o̲o̲l̲.̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲false_and, and_false, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2673:24: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2676:24: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [h1u,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2916:20: This simp argument is unused:
+  testBit_bitOr_single
+
+Hint: Omit it from the simp argument list.
+  simp [t̵e̵s̵t̵B̵i̵t̵_̵b̵i̵t̵O̵r̵_̵s̵i̵n̵g̵l̵e̵,̵ ̵kF]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2919:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:2919:10: 'all_goals simp at h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:3106:5: Variable name `ho12_lt` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:3317:50: This simp argument is unused:
+  List.getElem?_append_right (show revP.reverse.length ≤ i by simp [hlen])
+
+Hint: Omit it from the simp argument list.
+  simp [List.getD_eq_getElem?_getD, L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵ ̵(̵s̵h̵o̵w̵ ̵r̵e̵v̵P̵.̵r̵e̵v̵e̵r̵s̵e̵.̵l̵e̵n̵g̵t̵h̵ ̵≤̵ ̵i̵ ̵b̵y̵ ̵s̵i̵m̵p̵ ̵[̵h̵l̵e̵n̵]̵)̵,̵ ̵hlen]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:3345:16: 'change (if neg then (-1 : ℤ) else 1) * _ * _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FourQubitMagic/FourQubitW52DPLLSoundness.lean:3557:59: exponent 4096 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [8645/8671] Replayed FourQubitMagic.FourQubitW52Orbit0Soundness
+warning: FourQubitMagic/FourQubitW52Orbit0Soundness.lean:332:48: This simp argument is unused:
+  List.getElem?_append_right (show rP.reverse.length ≤ i by simp [hlp])
+
+Hint: Omit it from the simp argument list.
+  simp [List.getD_eq_getElem?_getD, L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵ ̵(̵s̵h̵o̵w̵ ̵r̵P̵.̵r̵e̵v̵e̵r̵s̵e̵.̵l̵e̵n̵g̵t̵h̵ ̵≤̵ ̵i̵ ̵b̵y̵ ̵s̵i̵m̵p̵ ̵[̵h̵l̵p̵]̵)̵,̵ ̵hlp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52Orbit0Soundness.lean:339:48: This simp argument is unused:
+  List.getElem?_append_right (show rS.reverse.length ≤ i by simp [hls])
+
+Hint: Omit it from the simp argument list.
+  simp [List.getD_eq_getElem?_getD, L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵a̵p̵p̵e̵n̵d̵_̵r̵i̵g̵h̵t̵ ̵(̵s̵h̵o̵w̵ ̵r̵S̵.̵r̵e̵v̵e̵r̵s̵e̵.̵l̵e̵n̵g̵t̵h̵ ̵≤̵ ̵i̵ ̵b̵y̵ ̵s̵i̵m̵p̵ ̵[̵h̵l̵s̵]̵)̵,̵ ̵hls]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52Orbit0Soundness.lean:1385:22: This simp argument is unused:
+  Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  simp [hi,̵ ̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵f̵i̵l̵t̵e̵r̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52Orbit0Soundness.lean:1478:51: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [h1, h2, h3, ↓reduceIte, t̵r̵u̵e̵_̵a̵n̵d̵,̵ ̵false_and, and_false, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitW52Orbit0Soundness.lean:1478:61: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  simp only [h1, h2, h3, ↓reduceIte, true_and, f̵al̵s̵e̵_̵a̵nd,̵ ̵a̵n̵d̵_false, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8652/8671] Replayed FourQubitMagic.FourQubitCDExact
+warning: FourQubitMagic/FourQubitCDExact.lean:478:30: This simp argument is unused:
+  hb1
+
+Hint: Omit it from the simp argument list.
+  simp [h̵b̵1̵,̵ ̵Ne.symm hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDExact.lean:638:22: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDExact.lean:639:22: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FourQubitMagic/FourQubitCDExact.lean:421:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8657/8671] Replayed PauliContextuality.SectionRate
+warning: PauliContextuality/SectionRate.lean:18:44: Variable name `hs` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/SectionRate.lean:31:46: Variable name `hka1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PauliContextuality/SectionRate.lean:195:53: Variable name `hY` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8663/8671] Replayed PauliContextuality.SectionQFamily
+warning: PauliContextuality/SectionQFamily.lean:183:13: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PauliContextuality/SectionQFamily.lean:376:13: This simp argument is unused:
+  pow_succ _ (2 * j)
+
+Hint: Omit it from the simp argument list.
+  simp only [pow_s̵u̵c̵c̵ ̵_̵ ̵(̵2̵ ̵*̵ ̵j̵)̵,̵ ̵p̵o̵w̵_̵mul, neg_one_sq, one_pow] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionQFamily.lean:404:13: This simp argument is unused:
+  pow_succ _ (2 * j)
+
+Hint: Omit it from the simp argument list.
+  simp only [pow_s̵u̵c̵c̵ ̵_̵ ̵(̵2̵ ̵*̵ ̵j̵)̵,̵ ̵p̵o̵w̵_̵mul, neg_one_sq, one_pow] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PauliContextuality/SectionQFamily.lean:438:13: This simp argument is unused:
+  pow_succ _ (2 * j)
+
+Hint: Omit it from the simp argument list.
+  simp only [pow_s̵u̵c̵c̵ ̵_̵ ̵(̵2̵ ̵*̵ ̵j̵)̵,̵ ̵p̵o̵w̵_̵mul, neg_one_sq, one_pow] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8668/8671] Built PauliContextuality.YeBridgeQm (101s)
+ℹ [8669/8671] Built PauliContextuality.AuditSection (103s)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.AntisymSpectral.antisym_mulVec_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.AntisymSpectral.pair_bound  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.trace_cube_split  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.trace_H_cube  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.trace_O_part  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.Cm_antisym  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.trace_CC  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.completion  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.two_mul_card_Bs  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.card_OP_QMs  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.lines_QMs  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.lines_QMs_eq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.card_Wn  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionReal.coord_sq_le  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionReal.cubic_le  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionReal.reduce  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs2_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs3_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs4_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs5_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs6_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs7_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs8_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs9_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs10_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W_transfer  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W5_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W7_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W9_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W11_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W13_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W15_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W17_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W19_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.W21_ge_sq  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_asym  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionRate.caseA  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionRate.caseBC  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionRate.Gform  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionRate.Gbound  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_rate_ge3  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_rate  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_ratio  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_lines_pos  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_value_le  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_value_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_rho_tendsto  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.QMs_value_tendsto  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.Spectral.sig_join  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.Spectral.trace_T3  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.Spectral.trace_SST  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.Spectral.trace_S3  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.qjoin_qmi  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.card_qjoin  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.card_qmi_cast  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.sig_join_qmi  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.deg_QMs_le_of  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:22:0: OK   PauliCtx.SectionSquare.Xq_qmi_zero  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs5_le  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.Spectral.W21_le  (native certificates: 4)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs5_le_prod  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs6_le  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs7_le  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs8_le  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs9_le  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:37:0: OK   PauliCtx.SectionSquare.QMs10_le  (native certificates: 16)
+info: PauliContextuality/AuditSection.lean:40:0: OK   PauliCtx.SectionSquare.Np_join  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:40:0: OK   PauliCtx.SectionSquare.card_OP_quad  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:40:0: OK   PauliCtx.SectionSquare.qjoin_qplus  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:40:0: OK   PauliCtx.SectionSquare.deg_Xq_le_of  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:40:0: OK   PauliCtx.SectionSquare.sig_join_qplus  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs6_le  (native certificates: 7)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs7_le  (native certificates: 14)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs8_le  (native certificates: 7)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs9_le  (native certificates: 7)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs10_le  (native certificates: 14)
+info: PauliContextuality/AuditSection.lean:41:0: OK   PauliCtx.SectionSquare.QPs11_le  (native certificates: 14)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.xi_join  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.isQForm_qjoin  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.npC_conv  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.npC_join  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.hasC_qjoin  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.deg_Xq_type  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.deg_Xq_le_np  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:44:0: OK   PauliCtx.SectionSquare.fam_type  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:46:0: OK   PauliCtx.SectionSquare.fam_data  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:46:0: OK   PauliCtx.SectionSquare.fam_deg  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:46:0: OK   PauliCtx.SectionSquare.famQP  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:46:0: OK   PauliCtx.SectionSquare.famQM_gen  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:46:0: OK   PauliCtx.SectionSquare.famQM  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.tau_qhi  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.tau_qlo  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.sig_hhi  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.sig_hlo  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.np_h3C  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.np_h4C  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.np_e3C  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:47:0: OK   PauliCtx.SectionSquare.np_e4C  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QPs_fam3  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QPs_fam4  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QPs_fam8  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam1  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam2  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam3  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam4  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam5  (native certificates: 18)
+info: PauliContextuality/AuditSection.lean:48:0: OK   PauliCtx.SectionSquare.QMs_fam6  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs5_le_fam  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs6_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs7_le_fam  (native certificates: 18)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs8_le_fam  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs9_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs10_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs11_le_fam  (native certificates: 10)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs12_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:49:0: OK   PauliCtx.SectionSquare.QMs13_le_fam  (native certificates: 18)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs6_le_fam  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs7_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs8_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs9_le_fam  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs10_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs11_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs12_le_fam  (native certificates: 6)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs13_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:50:0: OK   PauliCtx.SectionSquare.QPs14_le_fam  (native certificates: 12)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.liftY_inj  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.omega_liftY  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.qplus_liftY  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.liftY_add  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.liftY_isLine  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.deg_liftY  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.deg_sec_y0  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.isOrth_refl  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.orth_trans  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.deg_sec_ge  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.QPs_sec_bound  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.cov_of  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.card_joint  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:53:0: OK   PauliCtx.SectionSquare.cov_of_pt  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs4_ge_sec  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs4_eq  (native certificates: 15)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs5_sec  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs5_ge_sec  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs5_ge_of_W7  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs6_sec  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:55:0: OK   PauliCtx.SectionSquare.QPs6_ge_sec  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:58:0: OK   PauliCtx.SectionSquare.Qp11_witness  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:58:0: OK   PauliCtx.SectionSquare.QPs6_le_wit  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:58:0: OK   PauliCtx.SectionSquare.QPs6_bounds  (native certificates: 4)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.gauss0  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.gaussG  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.orth0  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.two_card_ns  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.four_card_ptcov  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.eight_card_trans  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.trans_gen  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:61:0: OK   PauliCtx.SectionSquare.QPs_sec_gen  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs6_sec'  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs7_sec  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs6_ge_of_W9  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs6_exact_dvd  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs7_ge_of_W11  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:62:0: OK   PauliCtx.SectionSquare.QPs7_exact_dvd  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:65:0: OK   PauliCtx.SectionSquare.symp_eq_omega  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:65:0: OK   PauliCtx.SectionSquare.yeSign_isSignAssign  (native certificates: 0)
+info: PauliContextuality/AuditSection.lean:66:0: OK   PauliCtx.SectionSquare.gamma_cob4  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:66:0: OK   PauliCtx.SectionSquare.frustPairs_yeSign  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:66:0: OK   PauliCtx.SectionSquare.W7_ge_1575  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:66:0: OK   PauliCtx.SectionSquare.W7_eq_1575  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:66:0: OK   PauliCtx.SectionSquare.QPs5_eq_6975  (native certificates: 2)
+info: PauliContextuality/AuditSection.lean:67:0: OK   PauliCtx.SectionSquare.qminus_eq_quadForm  (native certificates: 1)
+info: PauliContextuality/AuditSection.lean:67:0: OK   PauliCtx.SectionSquare.frustPairs_yeSign_QM  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:67:0: OK   PauliCtx.SectionSquare.Qminus7_ge_315  (native certificates: 3)
+info: PauliContextuality/AuditSection.lean:67:0: OK   PauliCtx.SectionSquare.Qminus7_eq_315  (native certificates: 8)
+info: PauliContextuality/AuditSection.lean:67:0: OK   PauliCtx.SectionSquare.QMs3_eq_315  (native certificates: 8)
+✔ [8670/8671] Built PauliContextuality (96s)
+Build completed successfully (8671 jobs).

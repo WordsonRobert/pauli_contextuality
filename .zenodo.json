@@ -1,7 +1,7 @@
 {
-  "title": "pauli_contextuality: code, certificates and Lean 4 proofs for \"Almost half wrong: the contextuality degree of multi-qubit Pauli configurations\"",
+  "title": "pauli_contextuality: code, certificates and Lean 4 proofs for the contextuality degree of multi-qubit Pauli configurations (v2.0)",
   "upload_type": "software",
-  "description": "<p>Paper (PDF in <code>paper/</code>), independent Python certificate checker, search code and a Lean 4 + Mathlib formalisation (about 1,100 theorems) for the paper <em>Almost half wrong: the contextuality degree of multi-qubit Pauli configurations</em>.</p><p>The contextuality degree of a set of multi-qubit Pauli observables is the least number of contexts (commuting triples with product $\\pm I$) that a noncontextual value assignment must violate. We show that for any configuration that contains all of its contexts, the number of violated contexts equals half their number minus $\\mathrm{tr}(M_g^3)/(12\\cdot 2^N)$, where $M_g$ is a signed sum of the observables. One trace inequality turns this into a lower bound, and random states into an upper bound. For the $N$-qubit symplectic polar space the contextuality ratio therefore tends to $1/2$, with $1/2-\\rho_N=\\Theta(2^{-N/2})$: every noncontextual model gets almost half of the contexts wrong. The bound is exact precisely when a pure state has Pauli expectations of constant modulus on the configuration and zero off it. On three qubits these are the Hoggar SIC fiducials, so optimal assignments are sign patterns of maximally magic states; we also give a short proof that the four-qubit hyperbolic quadric has degree 315 and an exactly solved five-qubit configuration of degree 480. As linear-system nonlocal games, the symplectic family has quantum value 1 with $N$ EPR pairs and classical value tending to $5/6$, the minimum possible, with a matching dimension-gap law. We further prove NP-hardness of the degree for induced configurations, show that hard instances are exponentially sparse while dense ones are easy, develop transfer and rigidity for symmetric geometries, determine the degree of all subspace sections, and prove $\\deg Q^-(7,2)\\ge 216$ and new lower bounds for every $N\\ge 4$. Almost all results are formalised in Lean 4 with Mathlib (about 1,100 theorems), with every finite computation isolated and audited.</p>",
+  "description": "<p><strong>v2.0 (23 December 2026).</strong> One Lean 4 + Mathlib project (Lean v4.31.0) containing the v1.0 formalisation, the follow-up results R1&ndash;R36 and a backport of Z. Ye's four-qubit library (MIT): 571 audited theorems (397 kernel-only, 174 also trusting native_decide certificates), clean build with no sorry and no axiom. New: exact four-qubit values checked in one build, lower bounds Q&minus;(9,2) &ge; 6501, W(9,2) &ge; 28791, Q+(11,2) &ge; 120923, closed-form upper bounds, two-sided rates for W, Q+ and Q&minus;, the k-qubit barrier, the exact maximal four-qubit Pauli l1 norm 21+16&radic;6, noise thresholds and an exact log-qubit reduction. Also a script reproducing Table 1 of the note <em>Contextuality degrees of multi-qubit Pauli configurations as cubic traces</em>.</p><p>See CHANGELOG.md for exactly what v1.0 (26 November 2026) contained, what v2.0 adds, and credits: the trace identity and spectral bound were first posted by B. W. Jonah (October 2026) and formalised by A. S. Donahue; the four-qubit values are due to Jonah and to Li, Gupta and Ganesh.</p><p>Unchanged from v1.0: the independent Python certificate checker, search code, certificate data and working notes. The v1.0 manuscript <em>Almost half wrong: the contextuality degree of multi-qubit Pauli configurations</em> is no longer included; it remains in the v1.0 version of this record and in the v1.0 tag on GitHub.</p>",
   "creators": [
     {
       "name": "Wordson",
@@ -10,7 +10,7 @@
     },
     {
       "name": "A, Savith",
-      "affiliation": "IISER Kolkata"
+      "affiliation": "Department of Physical Sciences, IISER Kolkata"
     },
     {
       "name": "Mahibha, C. Jerin",
@@ -28,11 +28,37 @@
     "Lean 4",
     "formal verification"
   ],
+  "version": "2.0",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/WordsonRobert/pauli_contextuality",
-      "relation": "isSupplementTo",
-      "scheme": "url"
+      "identifier": "10.5281/zenodo.25185609",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23518323",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23510634",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23538829",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24548100",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2610.26465",
+      "relation": "references",
+      "scheme": "arxiv"
     }
   ]
 }

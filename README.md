@@ -2,57 +2,86 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567331.svg)](https://doi.org/10.5281/zenodo.24567331)
 
-**How many contexts must a noncontextual model get wrong?**
-Code, certificates and Lean 4 proofs for the paper
+**How many contexts must a noncontextual model get wrong?** This repository holds the code, certificates and Lean 4
+proofs behind our work on the contextuality degree of multi-qubit Pauli configurations:
 
-> *Almost half wrong: the contextuality degree of multi-qubit Pauli configurations*
-> Wordson, Savith A, C. Jerin Mahibha — [`paper/pauli_contextuality.pdf`](paper/pauli_contextuality.pdf)
+- *Almost half wrong: the contextuality degree of multi-qubit Pauli configurations*, by Wordson, Savith A and
+  C. Jerin Mahibha (the v1.0 manuscript, archived with v1.0 on Zenodo);
+- *Contextuality degrees of multi-qubit Pauli configurations as cubic traces*, a short note in preparation. Its Table 1
+  is reproduced in [`table1/`](table1/).
+
+## Versions
+
+| version | date | browse it | archive |
+|---|---|---|---|
+| **v2.0** (current) | 23 December 2026 | this branch, or [tag `v2.0`](https://github.com/WordsonRobert/pauli_contextuality/tree/v2.0) | Zenodo, new version of the record below |
+| **v1.0** | 26 November 2026 | [tag `v1.0`](https://github.com/WordsonRobert/pauli_contextuality/tree/v1.0) (exactly as released) | [10.5281/zenodo.24567331](https://doi.org/10.5281/zenodo.24567331) |
+
+[`CHANGELOG.md`](CHANGELOG.md) says exactly what v1.0 contained, what v2.0 adds, and the credits and corrections
+relative to v1.0. The v1.0 tag is never moved, so anyone can still see the state of the work on 26 November 2026.
 
 ---
 
 ## The question in 30 seconds
 
-Take some multi-qubit Pauli observables (like `XZ`, `YY`, `ZI`). Call three of them a **context** if they commute
-and multiply to `+I` or `−I`. A classical hidden-variable model has to give every observable a fixed value `±1`.
-On a context, the product of the three values should equal the sign (`+1` or `−1`). Quantum mechanics always gets
-this right. A classical model cannot: some contexts come out wrong.
+Take some multi-qubit Pauli observables (like `XZ`, `YY`, `ZI`).
 
-The **contextuality degree** is the smallest number of wrong contexts that any classical assignment can achieve.
+- A **context** is three of them that commute and multiply to `+I` or `−I`.
+- A classical (noncontextual) hidden-variable model gives every observable a fixed value `±1`. On each context, the
+  product of the three values should match the sign.
+- Quantum mechanics always gets this right. A classical model cannot: some contexts come out wrong.
+- The **contextuality degree** is the smallest number of wrong contexts that any classical assignment can achieve.
 
-The smallest example is the Peres–Mermin square (9 two-qubit observables, 6 contexts): every classical model gets
-at least 1 context wrong.
+The smallest example is the Peres–Mermin square: 9 two-qubit observables and 6 contexts, and every classical model
+gets at least 1 context wrong.
 
-## What we found
+## The central identity
 
-| | |
+For a set X of N-qubit Paulis together with all of its contexts, and an assignment g : X → {±1}:
+
+```
+number of wrong contexts  =  |contexts|/2  −  tr(M_g³) / (12 · 2^N),        M_g = Σ_a g(a) P_a
+```
+
+So the degree is fixed by the largest cubic trace of a signed sum of Pauli matrices. One positive-semidefinite trace
+inequality turns this into a lower bound, and the bound is attained exactly when some quantum state has Pauli
+expectations of equal size on X and zero elsewhere.
+
+The identity and the bound were first posted by B. W. Jonah. Our derivation and formalisation are independent; see
+[Credits](#credits).
+
+## Main results (with who did what)
+
+| result | status |
 |---|---|
-| **The key identity** | number of wrong contexts = `|contexts|/2 − tr(M³) / (12·2^N)`, where `M = Σ g(a)·P_a` is the signed sum of the observables. |
-| **The limit** | For all N-qubit Paulis, the fraction of contexts any classical model must get wrong tends to **½**, at rate **2^(−N/2)**. So: *almost half wrong*. |
-| **When the bound is exact** | Exactly when a quantum state has Pauli expectations of equal size on the observables and zero elsewhere ("Pauli-flat"). On 3 qubits these are the Hoggar SIC states, so the best classical assignments are sign patterns of maximally magic states. |
-| **Games** | Each configuration is a two-player game. Quantum players win always (with N EPR pairs); classical players win with probability `1 − deg/(3·|contexts|)`, which tends to **5/6**, the lowest possible for this kind of game. |
-| **Complexity** | Computing the degree is NP-hard, even when every possible context is included. Hard instances are exponentially sparse; dense ones are easy. |
-| **New numbers** | `deg W(7,2) ≥ 1451`, `deg W(9,2) ≥ 28786`, `deg Q⁻(7,2) ≥ 216`, `deg Q⁺(9,2) ≥ 6426`, `deg Q⁻(9,2) ≥ 4873`, a short proof of `deg Q⁺(7,2) = 315`, and a new 5-qubit configuration with degree exactly 480. |
+| deg W(5,2) = 63 via Hoggar's SIC (equality case also in Jonah); optimal assignments ↔ Hoggar fiducial projectors (15360 = 120 × 128) | ours (v1.0), Lean |
+| deg Q⁺(7,2) = 315: a two-line spectral proof with the flat state √(2/3)(\|+⟩^⊗4 − \|0⟩^⊗4) | first proved by Li–Gupta–Ganesh; our proof in Lean |
+| a five-qubit configuration X₄₉₆ with 10880 contexts and degree exactly 480 | ours (v1.0) and Donahue, independently; Lean |
+| ρ_N = deg W(2N−1,2)/\|L\| → 1/2 with 0.255·2^{−N/2} ≤ 1/2 − ρ_N ≤ 2^{−N/2} | upper side: Jonah, Donahue; lower side: ours; both in Lean |
+| the same two-sided rate for both quadric families Q⁺ and Q⁻ | ours (v2.0), Lean |
+| k-qubit barrier: local averaging can never prove more than ρ_k·\|L\| | ours (v2.0), Lean |
+| exact maximal four-qubit magic: max Σ_{P≠I}\|⟨P⟩\| = 21 + 16√6, certified by deg W(7,2) = 1575 | ours (v2.0), Lean |
+| deg Q⁻(7,2) = 315, deg W(7,2) = 1575, deg Q⁺(9,2) = 6975 | Jonah; Li–Gupta–Ganesh; Lean proof by Ye; checked in our build |
+| new bounds Q⁻(9,2) ≥ 6501, W(9,2) ≥ 28791, Q⁺(11,2) ≥ 120923, closed-form upper bounds for all n | ours (v2.0), Lean |
+| line–point games: classical value → 5/6 with perfect quantum strategies; noise thresholds | ours (v1.0/v2.0), Lean |
+| NP-hardness of the degree, also for induced configurations; exact log-qubit reduction | ours, reductions in Lean |
 
-Main geometries (best known values):
-
-| geometry | qubits | contexts | degree |
-|---|---|---|---|
-| W(3,2) (doily) | 2 | 15 | 3 |
-| W(5,2) | 3 | 315 | 63 |
-| Q⁺(7,2) | 4 | 1575 | 315 |
-| Q⁻(7,2) | 4 | 1071 | between 216 and 315 |
-| W(7,2) | 4 | 5355 | between 1451 and 1575 |
-| W(9,2) | 5 | 86955 | between 28786 and 31479 |
+The full landscape of known values is in [`lean/docs/landscape_table.md`](lean/docs/landscape_table.md). For every
+value it records who obtained it first, the method, and how it is verified.
 
 ## What is in this repository
 
 ```
-paper/          the paper: pauli_contextuality.tex, the compiled PDF, and the class file
-lean/           Lean 4 + Mathlib formalisation (about 1,100 theorems, no sorry)
-certificates/   independent Python checker: re-verifies every finite fact in about a minute
-code/           the scripts that found the constructions, witnesses and bounds
-data/           machine-readable certificate data (JSON)
-blueprint/      working notes: every result with numbered proof steps (one file per topic)
+lean/           Lean 4 + Mathlib project: everything formalised (v1.0 + v2.0 + Ye's backported library)
+  PauliContextuality/   our modules (89)        FourQubitMagic/   Z. Ye's library (MIT), backported
+  audit/                which theorems are kernel-only and which trust native_decide
+  docs/                 results log R1–R36, landscape table of known values
+  build_evidence/       full clean build + audit log
+table1/         recomputes Table 1 of the cubic-trace note (numpy, a few seconds)
+certificates/   independent Python checker for every finite fact of the v1.0 paper (55 checks, about a minute)
+code/           v1.0 search and construction scripts
+data/           certificate data (JSON)
+blueprint/      v1.0 working notes: every result with numbered proof steps
 ```
 
 ## Check the results yourself
@@ -60,95 +89,82 @@ blueprint/      working notes: every result with numbered proof steps (one file 
 ```bash
 git clone https://github.com/WordsonRobert/pauli_contextuality.git
 cd pauli_contextuality
+pip install -r requirements.txt
 ```
 
-### 1. The quick check (about a minute, Python only)
+### 1. Table 1 of the note (a few seconds)
 
 ```bash
-pip install -r requirements.txt
-cd certificates
-python3 certify.py
+cd table1 && python3 recompute_table1.py
 ```
 
-This recomputes everything from scratch (Pauli products, all lines, all signs, every witness) and prints one
-`[PASS]` line per check: 37 core checks (hardness gadget, small geometries, witnesses) followed by 18 checks for
-the spectral results (labelled X1–X17). It exits with an error if anything fails. To run only the spectral
-checks: `python3 certify_asym.py`.
+This rebuilds 13 configurations from two to six qubits. For each it checks the trace identity, the number of
+violated contexts and the spectrum of M_g.
 
-### 2. The formal proofs (Lean 4)
+### 2. The v1.0 certificate checker (about a minute)
 
-You need [elan](https://github.com/leanprover/elan) (the Lean version manager).
+```bash
+cd certificates && python3 certify.py
+```
+
+### 3. The Lean proofs
+
+You need [elan](https://github.com/leanprover/elan). The toolchain is pinned to Lean `v4.31.0` and Mathlib
+`v4.31.0`.
 
 ```bash
 cd lean
-lake exe cache get     # download a prebuilt Mathlib (saves hours)
-lake build             # builds everything and prints the axiom audit
+lake exe cache get                                    # prebuilt Mathlib
+lake build PauliData PauliContextuality FourQubitMagic
 ```
 
-The toolchain is pinned to Lean `v4.31.0` and Mathlib `v4.31.0`. The build ends with an **axiom audit**: for each
-headline theorem it prints whether it uses only Lean's three standard axioms, or also trusts a finite computation
-done with `native_decide`. A saved copy of that output is in
-[`lean/build_evidence/audit_summary.txt`](lean/build_evidence/audit_summary.txt).
+The build runs three axiom audits. It fails if any audited theorem uses anything beyond Lean's three standard axioms
+(and, where stated, `native_decide` certificates for finite computations).
 
-Every theorem statement is listed verbatim in [`lean/THEOREMS.md`](lean/THEOREMS.md). The paper's Appendix C maps
-each numbered result to its Lean name.
-
-## Where to find each result
-
-| result (paper) | Lean file(s) in `lean/PauliContextuality/` | Python check |
-|---|---|---|
-| Pauli matrices, group law, cycle-sign lemma | `PauliMatrix`, `Basic`, `CycleSign`, `Invariance` | X2 |
-| Transfer, rigidity, packing barrier | `Cover`, `Transfer`, `Profile`, `Packing` | — |
-| Trace identity, spectral bound | `Spectral`, `SpectralConfig` | X1, X3 |
-| ρ_N → ½ and the rate 2^(−N/2) | `SpectralW`, `NegLines`, `Tensor`, `PhaseStates`, `Chain` | X3, X7–X10 |
-| Tight ⇔ Pauli-flat state | `Tight`, `TightConverse` | — |
-| W(5,2) = 63, Q⁺(7,2) = 315, X₄₉₆ = 480, gauge space | `SpectralExact`, `TightExamples`, `GaugeKernel` | X4–X6, X12–X14 |
-| Nonlocal games | `Game`, `QuantumGame` | X15 |
-| Small geometries, cones, sections | `GeoBounds`, `Quadrics5`, `ThreeQubit`, `Cone`, `Section`, `ConeQuad`, `QuadType`, `ConeSub`, `TangentQuad` | D1–D3, R1–R2, K1–K2 |
-| deg Q⁻(7,2) ≥ 216 | `Qminus`, `QminusBridge`, data in `lean/PauliData/Qm7Data.lean` | A1–A4, S1–S2 |
-| Hardness, density | `Hardness`, `Gadget`, `GadgetModel`, `ToE3`, `HardMain`, `Realize`, `RealizeDeg`, `NoDeletion`, `Tractable`, `Density`, `Intrinsic`, `Den3` | T1–T6, C1–C5 |
-
-**Not formalised** (proved in the paper only): the sharp constant (2/π)^(3/2) for the rate (needs continuous
-probability), the noise and sampling statements for games, the count 120 of optimal W(5,2) violated sets, and the
-complexity-class statements (the reductions themselves *are* formalised).
+- Result: 571 theorems audited, 397 kernel-only and 174 also trusting finite computations, 0 failures.
+- No `sorry` and no `axiom` anywhere.
+- The result-to-theorem map is in [`lean/README.md`](lean/README.md) (v2.0) and
+  [`lean/README_v1.md`](lean/README_v1.md) (v1.0).
 
 ## What exactly is trusted
 
-- **Lean.** No `sorry`, no user axioms. 195 of the 270 audited headline theorems use only `propext`,
-  `Classical.choice` and `Quot.sound`. The other 75 also trust finite computations evaluated by `native_decide`
-  (line counts, witness counts, the Q⁻(7,2) certificate). The Q⁻(7,2) data module is compiled to native code, so
-  that one certificate also trusts the C compiler.
-- **Python.** `certificates/certify.py` shares no code with the search scripts or the Lean data. It is a second,
-  unrelated computation of every finite fact.
+- **Lean.** Kernel-only theorems depend on `propext`, `Classical.choice` and `Quot.sound` only. The others also
+  trust finite computations evaluated by `native_decide`, such as line counts, witness counts and sign tables. Each
+  one is listed with its number of certificates in [`lean/audit/`](lean/audit/).
+- **Python.** `certificates/certify.py` and `table1/recompute_table1.py` share no code with the search scripts or
+  the Lean data.
 
-## Vocabulary (for readers new to the area)
+## Credits
 
-- **Pauli label**: an N-qubit Pauli operator written as a bit vector `(x|z)` of length 2N; e.g. `Y = (1|1)`.
-- **Line / context**: three distinct non-identity labels `a, b, a+b` that commute.
-- **Sign** of a line: `+1` or `−1`, the scalar in `P_a · P_b · P_c = ±I`.
-- **Assignment**: a choice of `±1` for every observable. A line is **violated** if the product of its three
-  values differs from its sign.
-- **Degree**: the minimum number of violated lines over all assignments. **Ratio**: degree / number of lines.
-- **W(2N−1,2)**: all N-qubit Paulis with all their lines. **Q⁺, Q⁻**: the two kinds of quadrics inside it
-  (Q⁺ = the real, symmetric Paulis).
-- **Induced configuration**: a set of Paulis together with *every* line it contains.
+- **B. W. Jonah:** the trace identity, the spectral bound, its equality case for the polar spaces and quadrics, and the
+  values 315, 1575 and 6975.
+  - Zenodo [23518323](https://zenodo.org/records/23518323), [23510634](https://zenodo.org/records/23510634) and
+    [23538829](https://zenodo.org/records/23538829), October 2026.
+- **A. S. Donahue:** the bound and its equality case for arbitrary sets of observables, in Lean, and a degree-480
+  five-qubit configuration (github.com/0thernes/hoggar-bound-lab).
+- **Z. Li, A. Gupta and V. Ganesh:** deg Q⁺(7,2) = 315, and the four-qubit values (arXiv:2610.26465).
+- **Z. Ye:** the Lean library in `lean/FourQubitMagic/`, MIT licence in `lean/FourQubitMagic/LICENSE_Ye_MIT`
+  (Zenodo 10.5281/zenodo.25185609).
+- **Ma and Zhang:** the tangent-hyperplane section case (Zenodo [24548100](https://zenodo.org/records/24548100)).
+- **de Boutray, Holweck, Giorgetti, Masson, Saniga, Muller and Kelleher:** the contextuality degree itself, the
+  SAT values for two and three qubits, and the heuristic upper bounds that many of the values above match.
 
 ## Citing
 
-Please cite the paper (see [`CITATION.cff`](CITATION.cff)). The code and proofs are archived on Zenodo:
-[doi:10.5281/zenodo.24567331](https://doi.org/10.5281/zenodo.24567331).
+Please cite the archive (concept DOI, always the latest version):
 
 ```bibtex
-@article{pauli_contextuality_2026,
-  title   = {Almost half wrong: the contextuality degree of multi-qubit {Pauli} configurations},
+@software{pauli_contextuality,
   author  = {Wordson and A, Savith and Mahibha, C. Jerin},
+  title   = {pauli\_contextuality: code, certificates and {Lean} 4 proofs for the contextuality degree of
+             multi-qubit {Pauli} configurations},
   year    = {2026},
-  note    = {arXiv:XXXX.XXXXX},
-  url     = {https://github.com/WordsonRobert/pauli_contextuality},
-  doi     = {10.5281/zenodo.24567331}
+  version = {2.0},
+  doi     = {10.5281/zenodo.24567331},
+  url     = {https://github.com/WordsonRobert/pauli_contextuality}
 }
 ```
 
 ## License
 
-MIT, see [`LICENSE`](LICENSE).
+MIT, see [`LICENSE`](LICENSE). Ye's library in `lean/FourQubitMagic/` keeps its own MIT licence.

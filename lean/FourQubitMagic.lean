@@ -1,0 +1,12 @@
+module
+
+public import FourQubitMagic.Basic
+public import FourQubitMagic.PauliGroup
+public import FourQubitMagic.SpikeFamily
+public import FourQubitMagic.GeneralLowerBound
+public import FourQubitMagic.FourQubitSpectralAndTuran
+public import FourQubitMagic.FourQubitContextualityMUB
+public import FourQubitMagic.FourQubitUnconditionalMUB
+public import FourQubitMagic.FourQubitCDExact
+public import FourQubitMagic.GeneralContextualityLift
+public import FourQubitMagic.TwoQubitExactCert

@@ -1,15 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this code or the formal proofs, please cite the paper."
-title: "Almost half wrong: the contextuality degree of multi-qubit Pauli configurations"
+message: "If you use this code or the formal proofs, please cite this archive."
+title: "pauli_contextuality: code, certificates and Lean 4 proofs for the contextuality degree of multi-qubit Pauli configurations"
 authors:
   - name: "Wordson"
     affiliation: "Department of Mathematics and Statistics, IISER Kolkata"
     orcid: "https://orcid.org/0009-0001-7340-5530"
   - name: "Savith A"
-    affiliation: "IISER Kolkata"
+    affiliation: "Department of Physical Sciences, IISER Kolkata"
   - name: "C. Jerin Mahibha"
     affiliation: "Meenakshi Sundararajan Engineering College, Chennai"
 license: MIT
 doi: "10.5281/zenodo.24567331"
 repository-code: "https://github.com/WordsonRobert/pauli_contextuality"
-date-released: 2026-11-26
+date-released: 2026-12-23
+version: "2.0"

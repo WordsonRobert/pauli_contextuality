@@ -15,3 +15,7 @@ lean_lib «PauliData» where
 
 @[default_target]
 lean_lib «PauliContextuality» where
+
+/-- Zhaoting Ye's four-qubit library (MIT), backported from Lean/Mathlib v4.36.0 to v4.31.0. -/
+lean_lib «FourQubitMagic» where
+  leanOptions := #[⟨`maxHeartbeats, (2000000 : Nat)⟩, ⟨`autoImplicit, false⟩]
