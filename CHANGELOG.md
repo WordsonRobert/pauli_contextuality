@@ -1,8 +1,12 @@
 # Changelog
 
 This file says what each archived version of the repository contains, so that the two releases can be told
-apart. Both are on Zenodo under the same concept DOI,
-[10.5281/zenodo.24567331](https://doi.org/10.5281/zenodo.24567331); each release also gets its own version DOI.
+apart. Both are on Zenodo under one DOI for all versions, [10.5281/zenodo.24567330](https://doi.org/10.5281/zenodo.24567330), and each release has its own:
+
+| version | DOI |
+|---|---|
+| v2.0 (23 December 2026) | [10.5281/zenodo.25558766](https://doi.org/10.5281/zenodo.25558766) |
+| v1.0 (26 November 2026) | [10.5281/zenodo.24567331](https://doi.org/10.5281/zenodo.24567331) |
 
 ---
 

@@ -1,6 +1,6 @@
 # pauli_contextuality
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567331.svg)](https://doi.org/10.5281/zenodo.24567331)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567330.svg)](https://doi.org/10.5281/zenodo.24567330)
 
 **How many contexts must a noncontextual model get wrong?** This repository holds the code, certificates and Lean 4
 proofs behind our work on the contextuality degree of multi-qubit Pauli configurations:
@@ -14,8 +14,10 @@ proofs behind our work on the contextuality degree of multi-qubit Pauli configur
 
 | version | date | browse it | archive |
 |---|---|---|---|
-| **v2.0** (current) | 23 December 2026 | this branch, or [tag `v2.0`](https://github.com/WordsonRobert/pauli_contextuality/tree/v2.0) | Zenodo, new version of the record below |
+| **v2.0** (current) | 23 December 2026 | this branch, or [tag `v2.0`](https://github.com/WordsonRobert/pauli_contextuality/tree/v2.0) | [10.5281/zenodo.25558766](https://doi.org/10.5281/zenodo.25558766) |
 | **v1.0** | 26 November 2026 | [tag `v1.0`](https://github.com/WordsonRobert/pauli_contextuality/tree/v1.0) (exactly as released) | [10.5281/zenodo.24567331](https://doi.org/10.5281/zenodo.24567331) |
+
+All versions: [10.5281/zenodo.24567330](https://doi.org/10.5281/zenodo.24567330) (always resolves to the latest version).
 
 [`CHANGELOG.md`](CHANGELOG.md) says exactly what v1.0 contained, what v2.0 adds, and the credits and corrections
 relative to v1.0. The v1.0 tag is never moved, so anyone can still see the state of the work on 26 November 2026.
@@ -151,7 +153,8 @@ The build runs three axiom audits. It fails if any audited theorem uses anything
 
 ## Citing
 
-Please cite the archive (concept DOI, always the latest version):
+Please cite the archive. The DOI below covers all versions and resolves to the latest; to cite one version exactly,
+use its own DOI from the table under Versions.
 
 ```bibtex
 @software{pauli_contextuality,
@@ -160,7 +163,7 @@ Please cite the archive (concept DOI, always the latest version):
              multi-qubit {Pauli} configurations},
   year    = {2026},
   version = {2.0},
-  doi     = {10.5281/zenodo.24567331},
+  doi     = {10.5281/zenodo.24567330},
   url     = {https://github.com/WordsonRobert/pauli_contextuality}
 }
 ```
